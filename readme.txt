@@ -33,7 +33,7 @@ Mailer does one thing — plain, authenticated SMTP — and adds what those leav
 
 * **Private by default:** the log keeps message content only for failed emails, so password-reset links of a working site never sit in your database (one SMTP plugin's log was readable without login in 2025, CVE-2025-11833).
 * **Backup inside the same send:** the visitor's form gets "sent", not an error, while the main server is down.
-* **Staging modes:** redirect every email to one address with Cc and Bcc removed, or send nothing and only log — safe copies of a live shop.
+* **Staging modes:** redirect every email to one address with Cc and Bcc removed, or hold every email back and only log it — safe copies of a live shop.
 * **Plain-language diagnostics:** the SMTP conversation with the password hidden, advice for the usual errors, a port check from your server and a local SPF/DMARC check (no external API).
 * **Hosts people actually use in Denmark and the EU:** presets for Simply.com, one.com, IONOS, Brevo, Mailgun EU, Zoho EU next to the global ones.
 
@@ -45,7 +45,7 @@ Mailer does one thing — plain, authenticated SMTP — and adds what those leav
 * **Backup connection** — when the main server fails, the same email goes out at once through a second SMTP server or PHP `mail()`, in the same request. The visitor never sees an error.
 * **Failure alerts** — an email (sent with PHP `mail()`, because your SMTP server may be what is down) and/or a webhook (Slack and Discord incoming webhooks, or your own endpoint: JSON with `text` and `content`). At most one per hour.
 * **Test & diagnostics** — a test email with the full SMTP conversation (password hidden) and plain-language advice for the usual errors; a check of outgoing ports 587, 465, 25 and 2525; the SPF and DMARC records of your sender domain.
-* **Staging modes** — send everything to one address (Cc and Bcc dropped, so real customers never get a copy), or send nothing at all and only log.
+* **Staging modes** — send everything to one address (Cc and Bcc dropped, so real customers never get a copy), or hold every email back and only log it.
 * **Sender control** — force the From address (and, separately, the From name), set a default Reply-To that is used only when an email has none, and send bounces to the From address.
 * **Credentials in wp-config.php** — define `LYNBRO_SMTP_HOST`, `LYNBRO_SMTP_USER`, `LYNBRO_SMTP_PASS` and friends to keep the login out of the database. Otherwise the password is encrypted with your site's keys.
 * **Import** host, port and sender from WP Mail SMTP, FluentSMTP, Easy WP SMTP or Post SMTP in one click.
