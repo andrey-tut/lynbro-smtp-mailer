@@ -4,7 +4,7 @@ Tags: smtp, email log, email, wp mail, deliverability
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.6
+Stable tag: 1.1.7
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -178,6 +178,9 @@ Log entries are included in WordPress' personal data export and erasure tools.
 
 == Changelog ==
 
+= 1.1.7 =
+* HTML mail that reaches the mailer without a text part (most WordPress plugins send HTML-only) gets one built from its HTML body, so it goes out as multipart/alternative instead of HTML-only, a spam signal (rspamd MIME_HTML_ONLY). A sender's own text part is kept. Off with the `lynbro_smtp_text_part` filter.
+
 = 1.1.6 =
 * Multisite: the mail log table is created on a site's first request when it is missing (network activation runs no activation on subsites; a mail sent from a subsite before its admin was opened could not be logged).
 
@@ -200,7 +203,7 @@ Log entries are included in WordPress' personal data export and erasure tools.
 
 = 1.1.1 =
 * Shared Lynbro admin 1.1.0: after two weeks of use and a first success (for example settings saved), this plugin's own screen asks once, politely and without stars, whether it is doing its job. Answers are per user: "Maybe later" or "Don't ask again", and only one Lynbro plugin asks in any 30 days.
-* A small "Suggested for this site" block under the plugin's main screen lists Lynbro plugins that fit what the site already uses (WooCommerce, forms, a Danish setup …), with the reason. It can be hidden; nothing installs on its own and nothing is sent anywhere.
+* A small "Suggested for this site" block under the plugin's main screen lists Lynbro plugins that fit what the site already uses (WooCommerce, forms, a Danish setup …), with the reason. It can be hidden; nothing installs on its own, and the block makes no request of its own.
 * Tab labels on Lynbro screens meet WCAG AA contrast.
 * Lynbro admin screens now read the plugin's bundled translations (languages/) when WordPress has no language pack for it, so a Danish admin sees Danish instead of English.
 

@@ -3,7 +3,7 @@
  * Plugin Name:       Lynbro SMTP Mailer
  * Plugin URI:        https://plugins.lynbro.dk/lynbro-smtp-mailer
  * Description:       Sends all WordPress email through your own SMTP server, with a searchable email log, resend, a backup connection, failure alerts and connection diagnostics. No upsells.
- * Version:           1.1.6
+ * Version:           1.1.7
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            LynBro ApS
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LYNBRO_SMTP_VERSION', '1.1.6' );
+define( 'LYNBRO_SMTP_VERSION', '1.1.7' );
 define( 'LYNBRO_SMTP_FILE', __FILE__ );
 define( 'LYNBRO_SMTP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LYNBRO_SMTP_URL', plugin_dir_url( __FILE__ ) );
@@ -32,6 +32,7 @@ require_once LYNBRO_SMTP_DIR . 'includes/options.php';
 require_once LYNBRO_SMTP_DIR . 'includes/providers.php';
 require_once LYNBRO_SMTP_DIR . 'includes/log.php';
 require_once LYNBRO_SMTP_DIR . 'includes/class-mailer.php';
+require_once LYNBRO_SMTP_DIR . 'includes/plain-text.php';
 require_once LYNBRO_SMTP_DIR . 'includes/alerts.php';
 require_once LYNBRO_SMTP_DIR . 'includes/diagnostics.php';
 require_once LYNBRO_SMTP_DIR . 'includes/import.php';
