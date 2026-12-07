@@ -159,7 +159,6 @@ function lynbro_smtp_render_page() {
 			default:
 				lynbro_smtp_render_tab_settings();
 		}
-		lynbro_smtp_render_review_prompt();
 		?>
 	</div>
 	<?php

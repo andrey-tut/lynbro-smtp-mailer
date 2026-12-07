@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the lynbro-smtp-mailer 1.1.5 package.
+# This file is distributed under the same license as the lynbro-smtp-mailer 1.1.8 package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: lynbro-smtp-mailer 1.1.5\n"
+"Project-Id-Version: lynbro-smtp-mailer 1.1.8\n"
 "Report-Msgid-Bugs-To: https://soge.dk\n"
-"POT-Creation-Date: 2026-11-18 05:49+0100\n"
+"POT-Creation-Date: 2026-12-07 04:32+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -275,7 +275,7 @@ msgstr ""
 msgid "Held back, 30 days"
 msgstr ""
 
-#: admin/log-tab.php:84 admin/log-tab.php:114 admin/settings.php:234
+#: admin/log-tab.php:84 admin/log-tab.php:114 admin/settings.php:233
 #: includes/log.php:363
 msgid "Status"
 msgstr ""
@@ -409,11 +409,11 @@ msgstr ""
 msgid "Delivered through:"
 msgstr ""
 
-#: admin/settings.php:114 admin/settings.php:570
+#: admin/settings.php:114 admin/settings.php:569
 msgid "You do not have sufficient permissions to access this page."
 msgstr ""
 
-#: admin/settings.php:119 lynbro-smtp-mailer.php:111
+#: admin/settings.php:119 lynbro-smtp-mailer.php:116
 msgid "Settings"
 msgstr ""
 
@@ -421,7 +421,7 @@ msgstr ""
 msgid "Test & diagnostics"
 msgstr ""
 
-#: admin/settings.php:121 admin/settings.php:453 admin/settings.php:525
+#: admin/settings.php:121 admin/settings.php:452 admin/settings.php:524
 #: includes/alerts.php:207 includes/log.php:347
 msgid "Email log"
 msgstr ""
@@ -448,435 +448,435 @@ msgid ""
 "resend, a backup connection and failure alerts. All free, no upsells."
 msgstr ""
 
-#: admin/settings.php:179
+#: admin/settings.php:178
 msgid "The email was sent again."
 msgstr ""
 
-#: admin/settings.php:180
+#: admin/settings.php:179
 msgid ""
 "The email could not be sent again — see the newest log entry for the reason."
 msgstr ""
 
-#: admin/settings.php:181
+#: admin/settings.php:180
 msgid "The content of this email was not kept, so it cannot be resent."
 msgstr ""
 
-#: admin/settings.php:182
+#: admin/settings.php:181
 msgid "Log entries deleted."
 msgstr ""
 
-#: admin/settings.php:183
+#: admin/settings.php:182
 msgid ""
 "Settings imported. Enter the SMTP password once and save — passwords are "
 "never copied from other plugins."
 msgstr ""
 
-#: admin/settings.php:212
+#: admin/settings.php:211
 msgid "Set in wp-config.php"
 msgstr ""
 
-#: admin/settings.php:240
+#: admin/settings.php:239
 #, php-format
 msgid ""
 "Email is sent with this server's own mail (PHP mail()), from %s, with a "
 "matching Return-Path."
 msgstr ""
 
-#: admin/settings.php:244
+#: admin/settings.php:243
 msgid ""
 "Return-Path is off: the server puts its own address on the envelope, so SPF "
 "checks that domain instead of yours."
 msgstr ""
 
-#: admin/settings.php:250
+#: admin/settings.php:249
 #, php-format
 msgid "Email is sent through %1$s on port %2$s."
 msgstr ""
 
-#: admin/settings.php:254
+#: admin/settings.php:253
 msgid ""
 "No SMTP server set yet — WordPress still sends with PHP mail(). Pick your "
 "provider below, fill in the login and save."
 msgstr ""
 
-#: admin/settings.php:257
+#: admin/settings.php:256
 msgid "Delivery is switched off: emails are logged but not sent."
 msgstr ""
 
-#: admin/settings.php:262
+#: admin/settings.php:261
 #, php-format
 msgid "Test mode: every email goes to %s instead of its recipients."
 msgstr ""
 
-#: admin/settings.php:267
+#: admin/settings.php:266
 msgid ""
 "The saved password can no longer be read because the site's security keys "
 "changed. Enter it again and save."
 msgstr ""
 
-#: admin/settings.php:273
+#: admin/settings.php:272
 #, php-format
 msgid "Last failure %1$s ago: %2$s"
 msgstr ""
 
-#: admin/settings.php:275
+#: admin/settings.php:274
 msgid "Show failed emails"
 msgstr ""
 
-#: admin/settings.php:282
+#: admin/settings.php:281
 #, php-format
 msgid ""
 "Also active: %s. Two mail plugins fight over the same email — deactivate the "
 "other one."
 msgstr ""
 
-#: admin/settings.php:293
+#: admin/settings.php:292
 #, php-format
 msgid "Import settings from %s"
 msgstr ""
 
-#: admin/settings.php:305
+#: admin/settings.php:304
 msgid "SMTP server"
 msgstr ""
 
-#: admin/settings.php:308
+#: admin/settings.php:307
 msgid "Provider"
 msgstr ""
 
-#: admin/settings.php:319
+#: admin/settings.php:318
 msgid "Host"
 msgstr ""
 
-#: admin/settings.php:323
+#: admin/settings.php:322
 msgid "Port and encryption"
 msgstr ""
 
-#: admin/settings.php:326
+#: admin/settings.php:325
 msgid "Encryption"
 msgstr ""
 
-#: admin/settings.php:327
+#: admin/settings.php:326
 msgid "TLS (STARTTLS) — usually port 587"
 msgstr ""
 
-#: admin/settings.php:328
+#: admin/settings.php:327
 msgid "SSL — usually port 465"
 msgstr ""
 
-#: admin/settings.php:329
+#: admin/settings.php:328
 msgid "None — only for a server on the same network"
 msgstr ""
 
-#: admin/settings.php:334
+#: admin/settings.php:333
 msgid "Authentication"
 msgstr ""
 
-#: admin/settings.php:335
+#: admin/settings.php:334
 msgid "The server needs a username and password (almost always)"
 msgstr ""
 
-#: admin/settings.php:338 admin/settings.php:427
+#: admin/settings.php:337 admin/settings.php:426
 msgid "Username"
 msgstr ""
 
-#: admin/settings.php:342 admin/settings.php:428
+#: admin/settings.php:341 admin/settings.php:427
 msgid "Password"
 msgstr ""
 
-#: admin/settings.php:345
+#: admin/settings.php:344
 msgid ""
 "The password comes from LYNBRO_SMTP_PASS in wp-config.php and is not stored "
 "in the database."
 msgstr ""
 
-#: admin/settings.php:347 admin/settings.php:428
+#: admin/settings.php:346 admin/settings.php:427
 msgid "Saved — leave empty to keep it"
 msgstr ""
 
-#: admin/settings.php:349 admin/settings.php:430
+#: admin/settings.php:348 admin/settings.php:429
 msgid "Remove the saved password"
 msgstr ""
 
-#: admin/settings.php:351
+#: admin/settings.php:350
 msgid ""
 "Stored encrypted with your site's security keys and never shown again. To "
 "keep it out of the database entirely, define it in wp-config.php (see About)."
 msgstr ""
 
-#: admin/settings.php:356
+#: admin/settings.php:355
 msgid "Certificate"
 msgstr ""
 
-#: admin/settings.php:358
+#: admin/settings.php:357
 msgid "Verify the server certificate"
 msgstr ""
 
-#: admin/settings.php:359 admin/settings.php:393 admin/settings.php:443
-#: admin/settings.php:457 admin/settings.php:462
+#: admin/settings.php:358 admin/settings.php:392 admin/settings.php:442
+#: admin/settings.php:456 admin/settings.php:461
 msgid "Default"
 msgstr ""
 
-#: admin/settings.php:360
+#: admin/settings.php:359
 msgid "Untick only for your own server with a self-signed certificate."
 msgstr ""
 
-#: admin/settings.php:367
+#: admin/settings.php:366
 msgid "Sender"
 msgstr ""
 
-#: admin/settings.php:370
+#: admin/settings.php:369
 msgid "From email"
 msgstr ""
 
-#: admin/settings.php:373
+#: admin/settings.php:372
 msgid "Force this address on every email, whatever other plugins set"
 msgstr ""
 
-#: admin/settings.php:373
+#: admin/settings.php:372
 msgid "Recommended"
 msgstr ""
 
-#: admin/settings.php:374
+#: admin/settings.php:373
 msgid ""
 "Use an address on a domain your SMTP account may send for, or providers "
 "reject or spam-folder the email."
 msgstr ""
 
-#: admin/settings.php:378
+#: admin/settings.php:377
 msgid "From name"
 msgstr ""
 
-#: admin/settings.php:381
+#: admin/settings.php:380
 msgid "Force this name too (off: forms and shops keep their own sender name)"
 msgstr ""
 
-#: admin/settings.php:385
+#: admin/settings.php:384
 msgid "Default Reply-To"
 msgstr ""
 
-#: admin/settings.php:388
+#: admin/settings.php:387
 msgid ""
 "Used only when an email has no Reply-To of its own, so contact-form replies "
 "still go to the visitor."
 msgstr ""
 
-#: admin/settings.php:392
+#: admin/settings.php:391
 msgid "Return-Path"
 msgstr ""
 
-#: admin/settings.php:393
+#: admin/settings.php:392
 msgid "Send bounces to the From address"
 msgstr ""
 
-#: admin/settings.php:399
+#: admin/settings.php:398
 msgid "Backup connection"
 msgstr ""
 
-#: admin/settings.php:400
+#: admin/settings.php:399
 msgid ""
 "When the main server fails, the same email is sent again through the backup "
 "at once — the visitor never sees an error."
 msgstr ""
 
-#: admin/settings.php:403
+#: admin/settings.php:402
 msgid "Backup"
 msgstr ""
 
-#: admin/settings.php:405
+#: admin/settings.php:404
 msgid "Use a backup when the main server fails"
 msgstr ""
 
-#: admin/settings.php:407
+#: admin/settings.php:406
 msgid "Another SMTP server"
 msgstr ""
 
-#: admin/settings.php:408
+#: admin/settings.php:407
 msgid "PHP mail() of this server (better than nothing; may land in spam)"
 msgstr ""
 
-#: admin/settings.php:413
+#: admin/settings.php:412
 msgid "Backup host"
 msgstr ""
 
-#: admin/settings.php:416
+#: admin/settings.php:415
 msgid "Backup port"
 msgstr ""
 
-#: admin/settings.php:417
+#: admin/settings.php:416
 msgid "Backup encryption"
 msgstr ""
 
-#: admin/settings.php:420
+#: admin/settings.php:419
 msgid "None"
 msgstr ""
 
-#: admin/settings.php:425
+#: admin/settings.php:424
 msgid "Backup login"
 msgstr ""
 
-#: admin/settings.php:428
+#: admin/settings.php:427
 msgid "Backup password"
 msgstr ""
 
-#: admin/settings.php:438
+#: admin/settings.php:437
 msgid "Delivery mode"
 msgstr ""
 
-#: admin/settings.php:441
+#: admin/settings.php:440
 msgid "Mode"
 msgstr ""
 
-#: admin/settings.php:443
+#: admin/settings.php:442
 msgid "Send normally"
 msgstr ""
 
-#: admin/settings.php:444
+#: admin/settings.php:443
 msgid "Test mode: send everything to one address (Cc and Bcc are dropped)"
 msgstr ""
 
-#: admin/settings.php:445
+#: admin/settings.php:444
 msgid "Redirect address"
 msgstr ""
 
-#: admin/settings.php:446
+#: admin/settings.php:445
 msgid "Do not send any email (staging copies) — emails are still logged"
 msgstr ""
 
-#: admin/settings.php:456
+#: admin/settings.php:455
 msgid "Log"
 msgstr ""
 
-#: admin/settings.php:457
+#: admin/settings.php:456
 msgid "Keep a log of every email (recipient, subject, status, error)"
 msgstr ""
 
-#: admin/settings.php:460
+#: admin/settings.php:459
 msgid "Keep message content"
 msgstr ""
 
-#: admin/settings.php:462
+#: admin/settings.php:461
 msgid "Only of failed emails, so they can be resent"
 msgstr ""
 
-#: admin/settings.php:463
+#: admin/settings.php:462
 msgid ""
 "Of every email (lets you resend anything; the log then holds password-reset "
 "links and order details)"
 msgstr ""
 
-#: admin/settings.php:464
+#: admin/settings.php:463
 msgid "Never"
 msgstr ""
 
-#: admin/settings.php:468
+#: admin/settings.php:467
 msgid "Keep entries for"
 msgstr ""
 
-#: admin/settings.php:469
+#: admin/settings.php:468
 msgid "days, then they are deleted automatically"
 msgstr ""
 
-#: admin/settings.php:475
+#: admin/settings.php:474
 msgid "Failure alerts"
 msgstr ""
 
-#: admin/settings.php:476
+#: admin/settings.php:475
 msgid ""
 "At most one alert per hour. The alert email is sent with PHP mail() of this "
 "server, because the SMTP server may be the thing that is down."
 msgstr ""
 
-#: admin/settings.php:479
+#: admin/settings.php:478
 msgid "Alert email"
 msgstr ""
 
-#: admin/settings.php:483
+#: admin/settings.php:482
 msgid "Webhook URL"
 msgstr ""
 
-#: admin/settings.php:486
+#: admin/settings.php:485
 msgid ""
 "Optional. A Slack or Discord incoming webhook, or your own HTTPS endpoint "
 "(JSON with \"text\" and \"content\"). The plugin posts the error text there "
 "— nothing else, and only when you set a URL."
 msgstr ""
 
-#: admin/settings.php:506
+#: admin/settings.php:505
 msgid "Import from another SMTP plugin"
 msgstr ""
 
-#: admin/settings.php:508
+#: admin/settings.php:507
 msgid ""
 "Copies host, port, encryption, username and sender. Passwords stay where "
 "they are — enter yours once after importing."
 msgstr ""
 
-#: admin/settings.php:514
+#: admin/settings.php:513
 #, php-format
 msgid "Import from %s"
 msgstr ""
 
-#: admin/settings.php:520
+#: admin/settings.php:519
 msgid ""
 "No settings of WP Mail SMTP, FluentSMTP, Easy WP SMTP or Post SMTP were "
 "found on this site."
 msgstr ""
 
-#: admin/settings.php:527
+#: admin/settings.php:526
 msgid "Download the log (CSV)"
 msgstr ""
 
-#: admin/settings.php:528
+#: admin/settings.php:527
 msgid "Delete every log entry?"
 msgstr ""
 
-#: admin/settings.php:528
+#: admin/settings.php:527
 msgid "Empty the log"
 msgstr ""
 
-#: admin/settings.php:545
+#: admin/settings.php:544
 msgid "Is it working for you?"
 msgstr ""
 
-#: admin/settings.php:546
+#: admin/settings.php:545
 msgid ""
 "Lynbro SMTP is free, with nothing locked. If it got your email delivered, a "
 "short review helps other people find it."
 msgstr ""
 
-#: admin/settings.php:548
+#: admin/settings.php:547
 msgid "Leave a review on WordPress.org"
 msgstr ""
 
-#: admin/settings.php:552
+#: admin/settings.php:551
 msgid "Something missing or broken?"
 msgstr ""
 
-#: admin/settings.php:553
+#: admin/settings.php:552
 msgid ""
 "Bug reports and ideas are read by the people who build the plugin. Opening "
 "these links sends nothing from your site."
 msgstr ""
 
-#: admin/settings.php:555
+#: admin/settings.php:554
 msgid "Ask in the support forum"
 msgstr ""
 
-#: admin/settings.php:556
+#: admin/settings.php:555
 msgid "Suggest a feature (public roadmap)"
 msgstr ""
 
-#: admin/settings.php:558
+#: admin/settings.php:557
 msgid ""
 "Posting a log line? Remove addresses first — the Test tab already hides the "
 "password."
 msgstr ""
 
-#: admin/settings.php:608 admin/settings.php:629
+#: admin/settings.php:607 admin/settings.php:628
 msgid "You do not have permission to do that."
 msgstr ""
 
-#: admin/settings.php:612
+#: admin/settings.php:611
 msgid "Enter a valid recipient address."
 msgstr ""
 
@@ -1518,7 +1518,7 @@ msgid ""
 "what to build next."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1361 includes/onboarding.php:85
+#: includes/lynbro-core/lynbro-core.php:1361
 msgid "Write a review"
 msgstr ""
 
@@ -1615,16 +1615,6 @@ msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:1655
 msgid "Reset to defaults"
-msgstr ""
-
-#: includes/onboarding.php:81
-msgid ""
-"Is Lynbro SMTP getting your email delivered? A few words on WordPress.org "
-"help others find a mail plugin without upsells."
-msgstr ""
-
-#: includes/onboarding.php:87
-msgid "No thanks"
 msgstr ""
 
 #: includes/options.php:194

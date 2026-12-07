@@ -4,7 +4,7 @@ Tags: smtp, email log, email, wp mail, deliverability
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.7
+Stable tag: 1.1.8
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -177,6 +177,9 @@ automatically after the retention period (30 days by default) and on uninstall.
 Log entries are included in WordPress' personal data export and erasure tools.
 
 == Changelog ==
+
+= 1.1.8 =
+* One review request only: the plugin's own review notice is gone, so only the shared Lynbro prompt can ask, and a "don't show again" given to the old notice is kept.
 
 = 1.1.7 =
 * HTML mail that reaches the mailer without a text part (most WordPress plugins send HTML-only) gets one built from its HTML body, so it goes out as multipart/alternative instead of HTML-only, a spam signal (rspamd MIME_HTML_ONLY). A sender's own text part is kept. Off with the `lynbro_smtp_text_part` filter.
